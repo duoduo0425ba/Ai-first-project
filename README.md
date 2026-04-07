@@ -44,7 +44,7 @@
 ## 文件结构
 
 ```
-/Users/wilson/Ai-test/
+~/Ai-test/
 ├── index.html          # 主页面（SPA 单页应用）
 ├── css/
 │   └── style.css       # 所有样式
